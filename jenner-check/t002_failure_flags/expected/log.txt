@@ -1,0 +1,67 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* stand-in for SASHELP.FAILURE: same Count column, a handful of rows around the threshold */
+5          data failure;
+6          	input Process $ Count;
+7          	datalines;
+14         ;
+15         run;
+NOTE: DATA WORK.FAILURE
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: The data set WORK.FAILURE has 6 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+16
+17         /* Question 10 */
+18         DATA q10;
+19         	SET failure;
+20         RUN;
+NOTE: DATA WORK.Q10
+
+
+NOTE: There were 6 observations read from the data set WORK.FAILURE.
+NOTE: The data set WORK.Q10 has 6 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+21
+22         /* Part a */
+23         DATA q10_a;
+24         	SET q10;
+25         	LENGTH isAboveTen $ 5;
+26         	IF Count >= 10 THEN isAboveTen = 'True';
+27         	IF Count < 10 THEN isAboveTen = 'False';
+28         	KEEP Count isAboveTen;
+29         RUN;
+NOTE: DATA WORK.Q10_A
+
+
+NOTE: There were 6 observations read from the data set WORK.Q10.
+NOTE: The data set WORK.Q10_A has 6 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+30
+31         /* Part b */
+32         DATA q10_b;
+33         	SET q10;
+34         	LENGTH isAboveTen $ 5;
+35         	IF Count >= 10 THEN isAboveTen = 'True';
+36         	ELSE isAboveTen = 'False';
+37         	KEEP Count isAboveTen;
+38         RUN;
+NOTE: DATA WORK.Q10_B
+
+
+NOTE: There were 6 observations read from the data set WORK.Q10.
+NOTE: The data set WORK.Q10_B has 6 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+39
+40

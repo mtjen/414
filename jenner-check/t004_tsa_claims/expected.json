@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-11-29T07:31:28.444290Z",
+  "_captured_run_id": "r_d09e8e257ab448c0950e300d02513829",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.TSADATA has 12 observations and 14 variables.",
+    "NOTE: The data set WORK.TEMP has 11 observations and 14 variables.",
+    "NOTE: The data set WORK.TEMP2 has 11 observations and 14 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

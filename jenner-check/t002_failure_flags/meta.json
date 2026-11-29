@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_failure_flags",
+  "source_file": "A06_Q5-Q10.sas",
+  "source_blob_sha": "221b334da7085cfa76e46b3933fe48e28691e8a5",
+  "source_commit": "36f9ecea177e5214969a09a0570b750749e528a4",
+  "notes": "Question 10 of A06 (IF/IF vs IF/ELSE flag); SASHELP.FAILURE replaced by a 6-row stand-in dataset defined in autoexec."
+}

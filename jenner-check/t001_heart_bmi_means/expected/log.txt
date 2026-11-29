@@ -1,0 +1,50 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* Question 2 */
+5          DATA q9;
+6          	SET SASHELP.HEART;
+7          RUN;
+NOTE: DATA WORK.Q9
+
+
+NOTE: There were 50 observations read from the data set SASHELP.HEART.
+NOTE: The data set WORK.Q9 has 50 observations and 17 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+8
+9          DATA q9_b;
+10         	SET q9;
+11         	bmi = Weight / (Height ** 2) * 703;
+12         	KEEP Height Weight Sex bmi;
+13         RUN;
+NOTE: DATA WORK.Q9_B
+
+
+NOTE: There were 50 observations read from the data set WORK.Q9.
+NOTE: The data set WORK.Q9_B has 50 observations and 4 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+14
+15         /* turn on ODS graphics */
+16         ODS GRAPHICS ON;
+NOTE: ODS Graphics is ON (format=SVG).
+17
+18         PROC MEANS DATA = q9_b MEAN VAR RANGE MAXDEC = 2;
+19         	CLASS SEX;
+20         RUN;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+21
+22         PROC UNIVARIATE DATA = q9_b NOPRINT;
+23         	CLASS SEX;
+24         	HISTOGRAM BMI;
+25         RUN;
+NOTE: PROC UNIVARIATE
+NOTE: ODS plot written: ./ods_output/univariate_histogram_bmi.svg
+26
+27
+28

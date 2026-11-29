@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_tsa_claims",
+  "source_file": "case_study.sas",
+  "source_blob_sha": "c8b07183a01f09f39eb87a4af366c2d303a3a103",
+  "source_commit": "36f9ecea177e5214969a09a0570b750749e528a4",
+  "notes": "Cleaning and report steps of case_study; PROC IMPORT of the TSA csv replaced by a 12-row mock data step in autoexec; output paths made relative."
+}

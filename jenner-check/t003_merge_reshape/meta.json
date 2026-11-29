@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_merge_reshape",
+  "source_file": "a10_q1.sas",
+  "source_blob_sha": "c4d0135673232073cbea0176ac97f05560f22c06",
+  "source_commit": "36f9ecea177e5214969a09a0570b750749e528a4",
+  "notes": "Questions 2-7 of a10_q1 (merge, SQL join, narrow/wide reshape, TRANSPOSE); xlsx libname replaced by two mock 5-row datasets in autoexec."
+}
