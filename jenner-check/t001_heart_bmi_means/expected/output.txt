@@ -1,0 +1,16 @@
+                                                   The Jenner System               07:31 Sunday, November 29, 2026     1
+
+                                                  The MEANS Procedure
+
+                          N
+              Sex       Obs    Variable    Label                      Mean        Variance           Range
+              --------------------------------------------------------------------------------------------
+              Female     18    Height      Height (inches)           63.22            1.95            4.50
+                               Weight      Weight (pounds)          143.94          123.58           37.00
+                               bmi                                   25.40            8.10            8.88
+
+              Male       32    Height      Height (inches)           69.81            5.27            8.00
+                               Weight      Weight (pounds)          189.75          114.13           40.00
+                               bmi                                   27.46            5.88            7.54
+              --------------------------------------------------------------------------------------------
+

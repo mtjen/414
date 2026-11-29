@@ -1,0 +1,98 @@
+                                                   The Jenner System               07:31 Sunday, November 29, 2026     1
+
+                                                   The FREQ Procedure
+
+                                                                                 Cumulative    Cumulative
+            Claim_Type                                 Frequency    Percent     Frequency      Percent
+            ------------------------------------------------------------------------------------------------
+            -                                                  1      8.33            1         8.33
+            Passenger Property Loss                            4     33.33            5        41.67
+            Passenger Property Loss/Personal Injur             1      8.33            6        50.00
+            Passenger Property Loss/Personal Injury            1      8.33            7        58.33
+            Property Damage                                    4     33.33           11        91.67
+            Property Damage/Personal Injury                    1      8.33           12       100.00
+
+                                                                     Cumulative    Cumulative
+                        Claim_Site         Frequency    Percent     Frequency      Percent
+                        ------------------------------------------------------------------------
+                        Checked Baggage            6     50.00            6        50.00
+                        Checkpoint                 4     33.33           10        83.33
+                        Other                      2     16.67           12       100.00
+
+                                                                         Cumulative    Cumulative
+                    Disposition                Frequency    Percent     Frequency      Percent
+                    --------------------------------------------------------------------------------
+                    -                                  1      8.33            1         8.33
+                    Approve in Full                    3     25.00            4        33.33
+                    Closed: Canceled                   1      8.33            5        41.67
+                    Deny                               3     25.00            8        66.67
+                    Settle                             3     25.00           11        91.67
+                    losed: Contractor Claim            1      8.33           12       100.00
+                                                   The Jenner System               07:31 Sunday, November 29, 2026     2
+
+                                                   The FREQ Procedure
+
+                                                      Date Issues
+
+                                                                   Cumulative    Cumulative
+                          date_issues    Frequency    Percent     Frequency      Percent
+                          --------------------------------------------------------------------
+                          0                      9     81.82            9        81.82
+                          1                      2     18.18           11       100.00
+                                                   The Jenner System               07:31 Sunday, November 29, 2026     3
+
+                                                   The FREQ Procedure
+
+                                                     Incident Year
+
+                                                                    Cumulative    Cumulative
+                         incident_year    Frequency    Percent     Frequency      Percent
+                         ----------------------------------------------------------------------
+                         2003                     1     11.11            1        11.11
+                         2004                     1     11.11            2        22.22
+                         2006                     1     11.11            3        33.33
+                         2007                     1     11.11            4        44.44
+                         2008                     1     11.11            5        55.56
+                         2009                     1     11.11            6        66.67
+                         2010                     1     11.11            7        77.78
+                         2012                     1     11.11            8        88.89
+                         2015                     1     11.11            9       100.00
+                                                Number of Claims by Year           07:31 Sunday, November 29, 2026     4
+
+                                                   The FREQ Procedure
+
+                                                       Claim Type
+
+                                                                         Cumulative    Cumulative
+                    Claim_Type                 Frequency    Percent     Frequency      Percent
+                    --------------------------------------------------------------------------------
+                    Passenger Property Loss            3     50.00            3        50.00
+                    Property Damage                    3     50.00            6       100.00
+
+                                                       Claim Site
+
+                                                                     Cumulative    Cumulative
+                        Claim_Site         Frequency    Percent     Frequency      Percent
+                        ------------------------------------------------------------------------
+                        Checked Baggage            3     50.00            3        50.00
+                        Checkpoint                 2     33.33            5        83.33
+                        Other                      1     16.67            6       100.00
+
+                                                                         Cumulative    Cumulative
+                    Disposition                Frequency    Percent     Frequency      Percent
+                    --------------------------------------------------------------------------------
+                    Approve in Full                    2     33.33            2        33.33
+                    Closed:Contractor Claim            1     16.67            3        50.00
+                    Deny                               2     33.33            5        83.33
+                    Settle                             1     16.67            6       100.00
+                                                Number of Claims by Year           07:31 Sunday, November 29, 2026     5
+
+                                                  The MEANS Procedure
+
+                                     Analysis Variable : Close_Amount Close Amount
+
+                                      Mean         Minimum         Maximum             Sum
+                              ------------------------------------------------------------
+                                        95               0             300             568
+                              ------------------------------------------------------------
+

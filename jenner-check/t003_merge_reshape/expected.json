@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-11-29T07:31:28.442838Z",
+  "_captured_run_id": "r_ea3591e1cc4b43cd9adef7457ff60d94",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: The data set WORK.SORTED00 has 5 observations and 4 variables.",
+    "NOTE: The data set WORK.SORTED01 has 5 observations and 2 variables.",
+    "NOTE: The data set WORK.DATA414 has 5 observations and 5 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": [
+      "Variable student already exists on file WORK.SQL414."
+    ]
+  }
+}

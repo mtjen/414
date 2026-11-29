@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_heart_bmi_means",
+  "source_file": "A07_Q1-Q5.sas",
+  "source_blob_sha": "2b3d6149b41a82600231a794139bea743c3396f2",
+  "source_commit": "36f9ecea177e5214969a09a0570b750749e528a4",
+  "notes": "Question 2 of A07 (BMI from SASHELP.HEART, PROC MEANS/UNIVARIATE by SEX); script lines unchanged."
+}
